@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0908" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="description" content="纪念中国工农红军长征 —— 一份滚动叙事 H5 课程作业。从于都河到吴起镇，二万五千里。" />
+  <meta property="og:title" content="长征 · 二万五千里" />
+  <meta property="og:description" content="从于都河到吴起镇，一支队伍用双脚丈量了一个民族的命运。" />
+  <!-- 部署后取消下一行注释，并替换为真实 HTTPS 绝对地址，可改善微信默认分享的缩略图 -->
+  <!-- <meta property="og:image" content="https://你的域名/changzheng-h5/preview/01-cover.jpg" /> -->
+  <title>长征 · 二万五千里</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0908'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23c9a05f' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23a3241c'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!--[if IE]>
+  <div style="padding:14px 18px;background:#f4f1ea;color:#3a2f26;font:14px/1.7 'Microsoft YaHei',sans-serif;text-align:center;border-bottom:1px solid #ddd">
+    当前使用 IE 浏览器，部分排版与动画无法正常显示。建议改用 Chrome、Edge、Firefox 或 Safari 打开。
+  </div>
+  <![endif]-->
+
+  <!-- 全局纸纹颗粒 -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- 顶部阅读进度 -->
+  <div class="progress" aria-hidden="true">
+    <i id="progressBar"></i>
+  </div>
+
+  <main>
+
+    <!-- ===================== 序 ===================== -->
+    <header class="hero" id="top">
+      <div class="hero__moon" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <p class="hero__eyebrow">1934.10 — 1936.10</p>
+        <h1 class="hero__title">长征</h1>
+        <div class="hero__rule" aria-hidden="true"></div>
+        <p class="hero__sub">二万五千里</p>
+        <p class="hero__line">一支队伍，用双脚丈量了一个民族的命运。</p>
+        <button class="btn btn--start" id="startBtn" type="button">开始这段路</button>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span></span>
+        向下
+      </div>
+    </header>
+
+    <!-- ===================== 01 出发 ===================== -->
+    <section class="act" id="act-01">
+      <div class="act__inner">
+        <div class="act__meta reveal">
+          <span class="act__no">01</span>
+          <span class="act__year">1934</span>
+        </div>
+
+        <h2 class="act__title reveal" style="--d:.05s">于都河，夜</h2>
+
+        <figure class="figure reveal" style="--d:.1s">
+          <svg viewBox="0 0 400 250" role="img" aria-label="夜色中的于都河与远山">
+            <defs>
+              <linearGradient id="river1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1b1613" />
+                <stop offset="1" stop-color="#0b0908" />
+              </linearGradient>
+              <!-- 用遮罩挖出一弯新月 -->
+              <mask id="moonMaskYudu">
+                <rect width="400" height="250" fill="#000" />
+                <circle cx="306" cy="66" r="25" fill="#fff" />
+                <circle cx="319" cy="57" r="23" fill="#000" />
+              </mask>
+            </defs>
+            <!-- 月亮 -->
+            <circle cx="306" cy="66" r="44" fill="#c9a05f" fill-opacity=".05" />
+            <circle cx="306" cy="66" r="25" fill="#e6cfa2" fill-opacity=".5" mask="url(#moonMaskYudu)" />
+            <!-- 远山 -->
+            <path d="M0 152 70 118 126 150 196 104 264 152 332 124 400 154V250H0Z" fill="#120f0d" />
+            <!-- 水面 -->
+            <rect y="150" width="400" height="100" fill="url(#river1)" />
+            <!-- 波纹 -->
+            <g stroke="#c9a05f" stroke-opacity=".16" fill="none">
+              <path d="M20 180h120" />
+              <path d="M170 180h90" />
+              <path d="M300 180h80" />
+              <path d="M60 200h150" />
+              <path d="M240 200h120" />
+              <path d="M0 222h110" />
+              <path d="M130 222h190" />
+            </g>
+            <!-- 小船 -->
+            <g transform="translate(150 186)">
+              <path d="M0 6q22 10 44 0l-6 8H6Z" fill="#a3241c" fill-opacity=".75" />
+              <path d="M22 6V-14" stroke="#e9e0d2" stroke-opacity=".55" stroke-width="1.2" />
+              <path d="M22-14 38 2 22 6Z" fill="#e9e0d2" fill-opacity=".22" />
+            </g>
+          </svg>
+        </figure>
+
+        <p class="act__text reveal" style="--d:.15s">
+          1934 年 10 月，江西于都。八万六千人的队伍在夜色中渡过于都河。
+          没有人知道要去哪里，要走多远。他们只知道，必须走。
+        </p>
+        <p class="act__note reveal" style="--d:.2s">
+          那一夜，河上没有桥。木板、门板、床板，都被百姓拆下来铺成了浮桥。
+        </p>
+
+        <dl class="stat reveal" style="--d:.25s">
+          <div class="stat__item">
+            <dt class="stat__label">出发人数</dt>
+            <dd class="stat__value"><span class="count" data-to="86000" data-format="thousand">86,000</span><em>人</em></dd>
+          </div>
+          <div class="stat__item">
+            <dt class="stat__label">渡河时间</dt>
+            <dd class="stat__value">10.17<em>—10.20</em></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== 02 湘江 ===================== -->
+    <section class="act act--xiangjiang" id="act-02">
+      <div class="act__inner">
+        <div class="act__meta reveal">
+          <span class="act__no">02</span>
+          <span class="act__year">1934</span>
+        </div>
+
+        <h2 class="act__title reveal" style="--d:.05s">湘江，血</h2>
+
+        <figure class="figure reveal" style="--d:.1s">
+          <svg viewBox="0 0 400 230" role="img" aria-label="被血色浸染的湘江水面">
+            <defs>
+              <linearGradient id="blood" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#6e1712" stop-opacity=".0" />
+                <stop offset=".55" stop-color="#8c1f1a" stop-opacity=".38" />
+                <stop offset="1" stop-color="#a3241c" stop-opacity=".72" />
+              </linearGradient>
+              <radialGradient id="smokeFade">
+                <stop offset="0" stop-color="#e9e0d2" stop-opacity=".05" />
+                <stop offset="1" stop-color="#e9e0d2" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="400" height="230" fill="#0e0b0a" />
+            <!-- 硝烟 -->
+            <g fill="url(#smokeFade)">
+              <ellipse cx="86" cy="54" rx="76" ry="24" />
+              <ellipse cx="258" cy="40" rx="94" ry="20" />
+              <ellipse cx="340" cy="80" rx="64" ry="18" />
+              <ellipse cx="166" cy="90" rx="60" ry="16" />
+            </g>
+            <g fill="none" stroke="#a3241c">
+              <path d="M-20 150q60-26 120 0t120 0 120 0 120 0" stroke-opacity=".28" stroke-width="1.4" />
+              <path d="M-20 172q70-22 140 0t140 0 140 0" stroke-opacity=".44" stroke-width="1.4" />
+              <path d="M-20 194q80-20 160 0t160 0 160 0" stroke-opacity=".6" stroke-width="1.6" />
+              <path d="M-20 216q90-18 180 0t180 0 180 0" stroke-opacity=".75" stroke-width="1.8" />
+            </g>
+            <rect y="120" width="400" height="110" fill="url(#blood)" />
+            <g fill="#e9e0d2" fill-opacity=".5">
+              <circle cx="96" cy="140" r="1.4" /><circle cx="152" cy="132" r="1" />
+              <circle cx="228" cy="146" r="1.2" /><circle cx="286" cy="136" r="1" />
+            </g>
+          </svg>
+        </figure>
+
+        <p class="act__text reveal" style="--d:.15s">
+          1934 年 11 月底，湘江两岸。五天五夜的激战，江水被染成赤色。
+          中央红军由八万六千人锐减至三万余人。
+        </p>
+        <p class="act__note reveal" style="--d:.2s">
+          这是长征路上最惨烈的一战。也是从这一刻起，队伍开始追问：路，究竟该往哪里走？
+        </p>
+
+        <div class="decline reveal" style="--d:.25s" aria-label="兵力从八万六千人减至三万余人">
+          <div class="decline__row">
+            <span class="decline__num"><span class="count" data-to="86000" data-format="thousand">86,000</span></span>
+            <span class="decline__cap">出发时</span>
+          </div>
+          <div class="decline__arrow" aria-hidden="true"></div>
+          <div class="decline__row decline__row--after">
+            <span class="decline__num"><span class="count" data-to="30000" data-format="thousand">30,000</span></span>
+            <span class="decline__cap">湘江之后</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 遵义 ===================== -->
+    <section class="act act--zunyi" id="act-03">
+      <div class="act__inner">
+        <div class="act__meta reveal">
+          <span class="act__no">03</span>
+          <span class="act__year">1935</span>
+        </div>
+
+        <h2 class="act__title reveal" style="--d:.05s">一间会议室，<br />一盏不灭的灯</h2>
+
+        <figure class="figure figure--lamp reveal" style="--d:.1s">
+          <svg viewBox="0 0 400 260" role="img" aria-label="夜色中的一盏马灯">
+            <defs>
+              <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#ffcd7a" stop-opacity=".55" />
+                <stop offset=".45" stop-color="#c9a05f" stop-opacity=".16" />
+                <stop offset="1" stop-color="#c9a05f" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="400" height="260" fill="#0c0a09" />
+            <circle cx="200" cy="128" r="118" fill="url(#lampGlow)" />
+            <!-- 马灯 -->
+            <g transform="translate(200 132)" stroke="#e9e0d2" stroke-opacity=".7" fill="none" stroke-width="1.4">
+              <path d="M-16-58h32v10a10 10 0 0 1-10 10h-12a10 10 0 0 1-10-10Z" />
+              <path d="M-20-38h40l-6 52h-28Z" />
+              <path d="M-14-38v52M14-38v52" stroke-opacity=".3" />
+              <path d="M-24-14h48" stroke-opacity=".35" />
+              <path d="M-20 14h40v20a8 8 0 0 1-8 8h-24a8 8 0 0 1-8-8Z" />
+              <path d="M-8-78h16" stroke-opacity=".5" />
+              <path d="M0-78v10" stroke-opacity=".5" />
+            </g>
+            <ellipse cx="200" cy="118" rx="7" ry="11" fill="#ffcd7a" fill-opacity=".85" />
+            <ellipse cx="200" cy="118" rx="18" ry="24" fill="#ffcd7a" fill-opacity=".12" />
+            <!-- 窗棂投影 -->
+            <g stroke="#c9a05f" stroke-opacity=".07" fill="none">
+              <path d="M300 0v260M340 0v260M260 0v260" />
+              <path d="M260 60h140M260 120h140M260 180h140" />
+            </g>
+          </svg>
+        </figure>
+
+        <p class="act__text reveal" style="--d:.15s">
+          1935 年 1 月，贵州遵义。一场持续三天的会议，纠正了错误的军事路线，
+          确立了毛泽东在党中央和红军的领导地位。
+        </p>
+        <p class="act__note reveal" style="--d:.2s">
+          这是中国共产党历史上一个生死攸关的转折点。此后，这支队伍重新有了方向。
+        </p>
+
+        <dl class="stat stat--single reveal" style="--d:.25s">
+          <div class="stat__item">
+            <dt class="stat__label">遵义会议</dt>
+            <dd class="stat__value">01.15<em>—01.17</em></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== 04 四渡赤水（地图） ===================== -->
+    <section class="act act--map" id="act-04">
+      <div class="act__inner act__inner--wide">
+        <div class="act__meta reveal">
+          <span class="act__no">04</span>
+          <span class="act__year">1935</span>
+        </div>
+
+        <h2 class="act__title reveal" style="--d:.05s">四渡赤水</h2>
+        <p class="act__lead reveal" style="--d:.1s">
+          三个多月，四次渡过同一条河。
+        </p>
+
+        <figure class="map reveal" style="--d:.15s" id="mapFigure">
+          <svg viewBox="0 0 420 660" role="img" aria-labelledby="mapTitle mapDesc" id="mapSvg">
+            <title id="mapTitle">红军长征路线示意图</title>
+            <desc id="mapDesc">从江西于都出发，经湘江、通道、遵义、四渡赤水、巧渡金沙江、强渡大渡河、翻越夹金山与草地、突破腊子口，最终到达陕北吴起镇。</desc>
+
+            <!-- 网格底纹 -->
+            <g stroke="#c9a05f" stroke-opacity=".035" fill="none">
+              <path d="M0 110h420M0 220h420M0 330h420M0 440h420M0 550h420" />
+              <path d="M84 0v660M168 0v660M252 0v660M336 0v660" />
+            </g>
+
+            <!-- 山脉剪影 -->
+            <g fill="#14100e" stroke="#c9a05f" stroke-opacity=".05">
+              <path d="M0 300 60 250 108 292 160 236 214 300 268 258 330 306 420 270V360H0Z" />
+              <path d="M0 470 70 430 130 466 200 424 268 472 340 440 420 478V520H0Z" />
+            </g>
+
+            <!-- 河流示意 -->
+            <g stroke="#7d97a0" stroke-opacity=".18" fill="none" stroke-width="1.2">
+              <path d="M120 300q24 26 12 54t10 48" />
+              <path d="M60 250q30 20 40 52t-8 60" />
+              <path d="M100 210q26 14 34 40" />
+            </g>
+
+            <!-- 主路线 -->
+            <path id="route"
+                  d="M352 540
+                     C332 552 314 562 300 566
+                     C278 570 268 542 262 512
+                     C254 480 224 452 196 428
+                     C182 414 164 404 150 398
+                     C138 384 122 364 108 340
+                     C96 316 84 288 78 262
+                     C84 244 96 232 104 224
+                     C114 204 122 190 128 178
+                     C142 158 154 144 168 132
+                     C186 110 214 90 238 78"
+                  fill="none" stroke="#a3241c" stroke-width="2.6"
+                  stroke-linecap="round" pathLength="1"
+                  stroke-dasharray="1" stroke-dashoffset="1" />
+
+            <!-- 四渡赤水回路 -->
+            <path id="loop"
+                  d="M150 398 C130 404 126 424 140 434 C158 446 182 440 192 424 C198 412 186 400 172 395"
+                  fill="none" stroke="#c9a05f" stroke-width="1.6" stroke-dasharray="4 4"
+                  stroke-opacity=".8" pathLength="1" stroke-dashoffset="1" />
+
+            <!-- 节点 -->
+            <g class="route-node" data-order="0" transform="translate(352 540)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="-13" y="-11" text-anchor="end" class="node-label">于都</text>
+            </g>
+            <g class="route-node" data-order="1" transform="translate(300 566)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="-2" y="24" text-anchor="middle" class="node-label">湘江</text>
+            </g>
+            <g class="route-node" data-order="2" transform="translate(262 512)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="12" y="-8" class="node-label">通道</text>
+            </g>
+            <g class="route-node" data-order="3" transform="translate(196 428)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="12" y="-10" class="node-label">遵义</text>
+            </g>
+            <g class="route-node" data-order="4" transform="translate(150 398)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="-14" y="-10" text-anchor="end" class="node-label">赤水</text>
+            </g>
+            <g class="route-node" data-order="5" transform="translate(108 340)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="-14" y="4" text-anchor="end" class="node-label">金沙江</text>
+            </g>
+            <g class="route-node" data-order="6" transform="translate(78 262)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="-12" y="4" text-anchor="end" class="node-label">大渡河</text>
+            </g>
+            <g class="route-node" data-order="7" transform="translate(104 224)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="12" y="4" class="node-label">夹金山</text>
+            </g>
+            <g class="route-node" data-order="8" transform="translate(128 178)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="12" y="-6" class="node-label">草地</text>
+            </g>
+            <g class="route-node" data-order="9" transform="translate(168 132)">
+              <circle r="9" class="node-halo" /><circle r="3.4" class="node-dot" />
+              <text x="12" y="-6" class="node-label">腊子口</text>
+            </g>
+            <g class="route-node route-node--end" data-order="10" transform="translate(238 78)">
+              <circle r="12" class="node-halo" /><circle r="4" class="node-dot" />
+              <text x="14" y="4" class="node-label node-label--end">吴起镇</text>
+            </g>
+          </svg>
+          <figcaption class="map__cap">
+            <span class="map__legend">四渡赤水　① 土城　② 太平渡　③ 茅台　④ 二郎滩</span>
+            <span>路线为示意，非精确地理坐标</span>
+          </figcaption>
+        </figure>
+
+        <p class="act__text reveal" style="--d:.2s">
+          1935 年 1 月至 3 月，川黔滇边。声东击西，忽南忽北，
+          在数十万敌军的围堵之间，走出了一条谁也预料不到的路。
+        </p>
+        <p class="act__note reveal" style="--d:.25s">
+          多年后，毛泽东把这称作自己军事生涯中的“得意之笔”。
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== 05 雪山草地 ===================== -->
+    <section class="act act--snow" id="act-05">
+      <div class="act__inner">
+        <div class="act__meta reveal">
+          <span class="act__no">05</span>
+          <span class="act__year">1935</span>
+        </div>
+
+        <h2 class="act__title reveal" style="--d:.05s">海拔四千米<br />以上</h2>
+
+        <figure class="figure reveal" style="--d:.1s">
+          <svg viewBox="0 0 400 250" role="img" aria-label="风雪中的雪山剪影">
+            <defs>
+              <linearGradient id="snowTop" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f4eee3" stop-opacity=".9" />
+                <stop offset="1" stop-color="#e9e0d2" stop-opacity=".1" />
+              </linearGradient>
+              <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e9e0d2" stop-opacity="0" />
+                <stop offset="1" stop-color="#e9e0d2" stop-opacity=".07" />
+              </linearGradient>
+            </defs>
+
+            <rect width="400" height="250" fill="#0a0908" />
+
+            <!-- 远景山脊 -->
+            <path d="M0 178 54 132 96 166 150 120 208 170 262 134 316 172 366 144 400 174V250H0Z"
+                  fill="#16120f" />
+            <!-- 中景山脊 -->
+            <path d="M0 202 62 158 112 192 170 144 226 196 286 160 344 198 400 166V250H0Z"
+                  fill="#100d0b" />
+            <!-- 主峰 -->
+            <path d="M58 250 172 64 288 250Z" fill="#18130f" />
+            <!-- 主峰积雪：顶点向下展开、下缘参差的雪线 -->
+            <path d="M172 64 212 130 194 120 178 140 160 118 140 128Z" fill="url(#snowTop)" />
+            <!-- 侧峰积雪 -->
+            <path d="M62 202 98 148 124 188 108 180 96 194 82 182Z" fill="url(#snowTop)" opacity=".45" />
+            <!-- 山脚薄雾 -->
+            <rect y="196" width="400" height="54" fill="url(#mist)" />
+            <!-- 飘雪 -->
+            <g fill="#e9e0d2" opacity=".3">
+              <circle cx="38" cy="42" r="1.2" /><circle cx="112" cy="72" r="1" />
+              <circle cx="212" cy="38" r="1.3" /><circle cx="302" cy="60" r="1" />
+              <circle cx="358" cy="98" r="1.2" /><circle cx="72" cy="122" r="1" />
+              <circle cx="252" cy="112" r="1.1" /><circle cx="332" cy="152" r="1" />
+              <circle cx="152" cy="92" r="1" /><circle cx="382" cy="32" r="1.1" />
+              <circle cx="22" cy="92" r="1" />
+            </g>
+          </svg>
+        </figure>
+
+        <p class="act__text reveal" style="--d:.15s">
+          1935 年 6 月，夹金山。空气稀薄，风雪无常。
+          有人走着走着就坐下了，再也没有站起来。
+        </p>
+        <p class="act__note reveal" style="--d:.2s">
+          两个月后，松潘草地。沼泽、暴雨、饥饿。皮带、草根、树皮，都成了粮食。
+        </p>
+
+        <dl class="stat reveal" style="--d:.25s">
+          <div class="stat__item">
+            <dt class="stat__label">翻越大山</dt>
+            <dd class="stat__value"><span class="count" data-to="18">18</span><em>座</em></dd>
+          </div>
+          <div class="stat__item">
+            <dt class="stat__label">跨过大河</dt>
+            <dd class="stat__value"><span class="count" data-to="24">24</span><em>条</em></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===================== 06 会师 ===================== -->
+    <section class="act act--join" id="act-06">
+      <div class="act__inner">
+        <div class="act__meta reveal">
+          <span class="act__no">06</span>
+          <span class="act__year">1935 — 1936</span>
+        </div>
+
+        <h2 class="act__title reveal" style="--d:.05s">吴起镇，<br />与更远的会宁</h2>
+
+        <figure class="figure reveal" style="--d:.1s">
+          <svg viewBox="0 0 400 230" role="img" aria-label="陕北高原上的日出与地平线">
+            <defs>
+              <linearGradient id="skyJoin" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0a0807" />
+                <stop offset=".55" stop-color="#231510" />
+                <stop offset="1" stop-color="#5b321f" />
+              </linearGradient>
+              <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#f3cf9b" stop-opacity=".5" />
+                <stop offset=".42" stop-color="#d99a52" stop-opacity=".16" />
+                <stop offset="1" stop-color="#d99a52" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+
+            <rect width="400" height="230" fill="url(#skyJoin)" />
+
+            <!-- 天光 -->
+            <circle cx="200" cy="152" r="86" fill="url(#sunGlow)" />
+            <g stroke="#f2cf9c" stroke-opacity=".07" fill="none">
+              <path d="M200 152 68 66" /><path d="M200 152 332 66" />
+              <path d="M200 152 116 34" /><path d="M200 152 284 34" />
+            </g>
+            <!-- 初升的太阳，下半沉在地平线之下 -->
+            <circle cx="200" cy="152" r="26" fill="#f2cf9c" fill-opacity=".92" />
+
+            <!-- 远处高原 -->
+            <path d="M0 154c30-5 52 4 82 2s40-9 76-7 46 9 78 5 44-7 74-3 46 8 90 2v77H0Z"
+                  fill="#0c0908" />
+            <!-- 近处丘陵 -->
+            <path d="M0 180c40-9 70 2 104-4s58-11 96-7 62 11 100 5 66-9 100-1v57H0Z"
+                  fill="#080605" />
+            <!-- 旗帜 -->
+            <g transform="translate(300 116)">
+              <path d="M0 0v54" stroke="#cfc4b4" stroke-opacity=".6" stroke-width="1.4" />
+              <path d="M0 2c10 4 20 2 28-2v18c-9 5-19 6-28 2Z" fill="#a3241c" />
+            </g>
+          </svg>
+        </figure>
+
+        <p class="act__text reveal" style="--d:.15s">
+          1935 年 10 月 19 日，中央红军到达陕北吴起镇。
+          一年，二万五千里。
+        </p>
+        <p class="act__note reveal" style="--d:.2s">
+          1936 年 10 月，红一、红二、红四方面军在甘肃会宁、静宁将台堡会师。
+          长征，胜利结束。
+        </p>
+
+        <div class="timeline reveal" style="--d:.25s">
+          <div class="timeline__item">
+            <span class="timeline__date">1935.10.19</span>
+            <span class="timeline__text">中央红军到达陕北吴起镇</span>
+          </div>
+          <div class="timeline__item">
+            <span class="timeline__date">1936.10</span>
+            <span class="timeline__text">红军三大主力在会宁、将台堡会师</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 尾声 · 数字 ===================== -->
+    <section class="sum" id="sum">
+      <div class="sum__inner">
+        <p class="sum__eyebrow reveal">尾声</p>
+        <h2 class="sum__title reveal" style="--d:.05s">二万五千里，<br />是什么概念</h2>
+
+        <div class="sum__grid">
+          <div class="sum__cell reveal" style="--d:.05s">
+            <span class="sum__num"><span class="count" data-to="368">368</span></span>
+            <span class="sum__unit">天</span>
+            <span class="sum__cap">中央红军长征历时</span>
+          </div>
+          <div class="sum__cell reveal" style="--d:.1s">
+            <span class="sum__num"><span class="count" data-to="14">14</span></span>
+            <span class="sum__unit">个省</span>
+            <span class="sum__cap">途经省份（当时区划）</span>
+          </div>
+          <div class="sum__cell reveal" style="--d:.15s">
+            <span class="sum__num"><span class="count" data-to="12500" data-format="thousand">12,500</span></span>
+            <span class="sum__unit">公里</span>
+            <span class="sum__cap">约合二万五千里</span>
+          </div>
+          <div class="sum__cell reveal" style="--d:.2s">
+            <span class="sum__num"><span class="count" data-to="7000">7000</span></span>
+            <span class="sum__unit">余人</span>
+            <span class="sum__cap">到达陕北时（出发 8.6 万）</span>
+          </div>
+        </div>
+
+        <p class="sum__text reveal" style="--d:.25s">
+          平均每天行进约三十四公里。<br />
+          每三百米，就有一名红军战士倒下。
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== 互动：点亮长征路 ===================== -->
+    <section class="trail-sec" id="trail">
+      <div class="trail-sec__inner">
+        <p class="trail-sec__eyebrow reveal">互动</p>
+        <h2 class="trail-sec__title reveal" style="--d:.05s">走一遍他们走过的路</h2>
+        <p class="trail-sec__hint reveal" style="--d:.1s">
+          点击下方按钮，让这条路线重新亮起来。
+        </p>
+
+        <div class="trail" id="trailBox">
+          <div class="trail__line" aria-hidden="true">
+            <i class="trail__fill" id="trailFill"></i>
+          </div>
+
+          <ol class="trail__list">
+            <li class="trail__item" style="--i:0"><i class="dot"></i><span>于都</span><em>1934.10</em></li>
+            <li class="trail__item" style="--i:1"><i class="dot"></i><span>湘江</span><em>1934.11</em></li>
+            <li class="trail__item" style="--i:2"><i class="dot"></i><span>通道</span><em>1934.12</em></li>
+            <li class="trail__item" style="--i:3"><i class="dot"></i><span>遵义</span><em>1935.01</em></li>
+            <li class="trail__item" style="--i:4"><i class="dot"></i><span>赤水</span><em>1935.01—03</em></li>
+            <li class="trail__item" style="--i:5"><i class="dot"></i><span>金沙江</span><em>1935.05</em></li>
+            <li class="trail__item" style="--i:6"><i class="dot"></i><span>大渡河</span><em>1935.05</em></li>
+            <li class="trail__item" style="--i:7"><i class="dot"></i><span>夹金山</span><em>1935.06</em></li>
+            <li class="trail__item" style="--i:8"><i class="dot"></i><span>草地</span><em>1935.08</em></li>
+            <li class="trail__item" style="--i:9"><i class="dot"></i><span>吴起镇</span><em>1935.10</em></li>
+          </ol>
+        </div>
+
+        <div class="trail-sec__actions reveal" style="--d:.15s">
+          <button class="btn btn--light" id="lightBtn" type="button">点亮这段路</button>
+          <p class="trail-sec__result" id="trailResult" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 结语 ===================== -->
+    <section class="coda" id="coda">
+      <div class="coda__inner">
+        <blockquote class="coda__quote reveal">
+          “长征是宣言书，长征是宣传队，<br />长征是播种机。”
+          <cite>毛泽东《论反对日本帝国主义的策略》1935.12</cite>
+        </blockquote>
+
+        <p class="coda__text reveal" style="--d:.1s">
+          今天，我们不必再走那二万五千里。<br />
+          但那条路上的东西，从未过时。
+        </p>
+
+        <p class="coda__words reveal" style="--d:.15s">
+          <span>信念</span><span>勇气</span><span>清醒</span><span>团结</span>
+        </p>
+
+        <div class="coda__seal reveal" style="--d:.2s" aria-hidden="true">长征</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== 页脚 ===================== -->
+  <footer class="foot">
+    <div class="foot__inner">
+      <p class="foot__line">小组作业 新媒体 H5</p>
+      <dl class="foot__meta">
+        <div><dt>课程</dt><dd>新媒体概论</dd></div>
+        <div><dt>姓名</dt><dd>已隐去</dd></div>
+        <div><dt>学号</dt><dd>已隐去</dd></div>
+      </dl>
+      <p class="foot__src">
+        史实参考：《中国共产党历史》第一卷、《毛泽东选集》第一卷、
+        中共中央党史研究室相关论述。路线图为示意，不构成精确地理标注。
+      </p>
+      <p class="foot__src">本作品仅用于课程学习与交流，非商业用途。</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="padding:24px;text-align:center;color:#a49a8c">
+      本作品需要启用 JavaScript 才能正常浏览动画效果。
+    </p>
+  </noscript>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/wechat-config.js" defer></script>
+  <script src="js/wechat.js" defer></script>
+</body>
+</html>
